@@ -6,7 +6,7 @@
 /*   By: kmaljian <kmaljian@student.42yerevan.am>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:55:19 by kmaljian          #+#    #+#             */
-/*   Updated: 2026/12/05 17:35:49 by kmaljian         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:42:36 by kmaljian         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
 	while (i < size && dest[i] != '\0')
 		i ++;
 	c = i;
-	if (size <=  c)
+	if (size <= c)
 		return (c + s);
 	while (src[j] != '\0' && i < size -1)
 	{
